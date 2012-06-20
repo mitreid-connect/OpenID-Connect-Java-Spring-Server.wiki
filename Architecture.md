@@ -43,6 +43,8 @@ Following is a list of the custom beans we are injecting:
  * org.mitre.openid.connect.token.ConnectTokenEnhancer
  * org.mitre.openid.connect.token.JdbcUserApprovalHandler [TODO, not fully implemented yet]
 
+![Architecture Diagram](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server/raw/master/docs/architectureDiagram.png)
+
 ## Tokens
 
 //using SECOAUTH token endpoint, with custom token services and token enhancer, etc
