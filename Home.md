@@ -19,3 +19,11 @@ If you run into javax.crypto.JceSecurity errors, do the following:
  * [Feature List](wiki/Feature-list)
  * [Build Instructions](wiki/Build-instructions)
  * [Architecture](wiki/Architecture)
+
+# Related Github projects
+
+* [simple-user-repository](https://github.com/jricher/simple-user-repository) 
+An example implementation of backend user data storage and management.
+
+* [simple-web-app](https://github.com/mitreid-connect/simple-web-app) 
+A simple application that shows the OpenIdConnectAuthenticationProvider and OIDCAuthenticationFilter in action.
