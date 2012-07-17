@@ -7,6 +7,7 @@ The following features are fully supported in our current implementation.
 * Authorization code flow
 * Implicit flow (pending an upstream change)
 * UserInfo endpoint
+* Manual client management through an administrator console
 ...
 
 ## Currently unsupported / pending implementation / incomplete
