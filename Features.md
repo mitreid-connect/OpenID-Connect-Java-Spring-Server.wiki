@@ -13,6 +13,11 @@ The following features are fully supported in our current implementation.
 
 The following features are not supported yet, but will be at some point. If we have a projected target for a given feature it will be listed here; if there is no projected target, that only means that we haven't set a target yet, not that it won't happen. 
 
+* Dynamic Client Registration
+* Session management
+
 ## Not targeted
 
 The following features are things that we are not planning on supporting with out implementation.
+
+* X509 
