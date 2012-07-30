@@ -16,7 +16,7 @@ If you run into javax.crypto.JceSecurity errors, do the following:
  
 # Project Information
 
- * [Supported Features](wiki/Supported-Features)
+ * [Supported Features](wiki/Features)
  * [Build Instructions](wiki/Build-instructions)
  * [Architecture](wiki/Architecture)
 
