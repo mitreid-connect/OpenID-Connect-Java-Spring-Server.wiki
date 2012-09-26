@@ -19,6 +19,7 @@ If you run into javax.crypto.JceSecurity errors, do the following:
  * [Supported Features](wiki/Features)
  * [Build Instructions](wiki/Build-instructions)
  * [Architecture](wiki/Architecture)
+ * [Maven Overlay](wiki/Maven-Overlay-Project-How-To)
 
 # Related Github projects
 
