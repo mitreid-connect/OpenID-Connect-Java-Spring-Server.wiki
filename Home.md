@@ -6,7 +6,8 @@ MITREid Connect is a reference implementation of the OpenID Connect protocol ser
  * [Build Instructions](wiki/Build-instructions)
  * [Architecture](wiki/Architecture)
  * [Maven Overlay](wiki/Maven-Overlay-Project-How-To), the recommended way to build and deploy a custom server
- * [Client Configuration](wiki/Client-configuration, configuration of the client filter
+ * [Client Configuration](wiki/Client-configuration), configuration of the client filter
+ * [Server API](wiki/API), RESTful API for managing clients, scopes, whitelists, blacklists, approvals, and tokens
 
 # Related Github projects
 
