@@ -50,7 +50,7 @@ Following is a list of the custom beans we are injecting:
  * OAuth2ClientRepository
  * JwtSigningAndValidationServiceDefault
 
-The diagram below shows how all of these pieces fit together.
+The diagram below shows how all of these pieces fit together. **_TODO: move diagrams to wiki_**
 ![Architecture Diagram](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server/raw/master/docs/architectureDiagram.png)
 
 ## Endpoints
