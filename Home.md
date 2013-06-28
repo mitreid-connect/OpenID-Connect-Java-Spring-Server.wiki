@@ -2,7 +2,7 @@ MITREid Connect is a reference implementation of the OpenID Connect protocol ser
 
 # Project Information
 
- * Maven dependency: We are now publishing this code through Maven under the org.mitre group ID. Index of available dependencies can be found here: http://mvnrepository.com/artifact/org.mitre.
+ * [Maven Artifacts](wiki/Maven-Dependency), a listing of our published Maven artifacts 
  * [Build Instructions](wiki/Build-instructions), how to build this project using Maven
  * [Client Filter Configuration](wiki/Client-configuration), how to configure the MITREid Connect Client-side filter
  * [Server Configuration](wiki/Server-configuration), how to configure the MITREid Connect server
