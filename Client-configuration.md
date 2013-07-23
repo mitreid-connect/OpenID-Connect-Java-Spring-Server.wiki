@@ -75,6 +75,12 @@ To validate ID token signatures, the client will need access to a validator for 
 <bean id="validatorCache" class="org.mitre.jwt.signer.service.impl.JWKSetSigningAndValidationServiceCacheService" /> 
 ```
 
+Depending on how the component scan is set up in the project, the validator may need to get set up as a property on the filter:
+
+```
+   <property name="validationServices" ref="validatorCache" />
+```
+
 ## Issuer Service
 
 ### Static Issuer Service
