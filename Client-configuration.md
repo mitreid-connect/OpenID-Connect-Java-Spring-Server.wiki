@@ -449,4 +449,4 @@ Builds the URL using an encrypted Request Object.
 </bean>
 ```
 
-The builder must have access to the `JWKSetValidator` bean in order to find the server's public keys to encrypt to.
+The builder must have access to the `JWKSetCacheService` bean in order to find the server's public keys to encrypt to.
