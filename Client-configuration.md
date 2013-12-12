@@ -436,16 +436,12 @@ Builds the URL using an encrypted Request Object.
 ```
 <bean class="org.mitre.openid.connect.client.service.impl.EncryptedAuthRequestUrlBuilder">
   <property name="encryptionService" ref="validatorCache" />
-  <property name="alg">
-    <bean class="com.nimbusds.jose.JWEAlgorithm">
-       <constructor-arg name="name">RSA1_5</constructor-arg>
-    </bean>
-  </property>
-  <property name="enc">
-    <bean class="com.nimbusds.jose.EncryptionMethod">
-       <constructor-arg name="name">A128CBC+HS256</constructor-arg>
-    </bean>
-  </property>
+    <property name="alg">
+      <util:constant static-field="com.nimbusds.jose.JWEAlgorithm.RSA1_5"/>
+    </property>
+    <property name="enc">
+      <util:constant static-field="com.nimbusds.jose.EncryptionMethod.A128GCM"/>
+    </property>
 </bean>
 ```
 
