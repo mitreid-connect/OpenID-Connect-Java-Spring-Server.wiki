@@ -1,3 +1,6 @@
+### Example Overlay Project
+You can find an example of the results of this guide [here](https://github.com/mitreid-connect/example-openid-connect-overlay).
+
 ### Steps to create an overlay project
 1. Create a directory for the top level: `mkdir example-openid-connect-overlay`
 2. Create `example-openid-connect-overlay/pom.xml`
@@ -9,7 +12,7 @@
   <groupId>org.example</groupId>
   <artifactId>example-openid-connect-overlay</artifactId>
   <packaging>pom</packaging>
-  <version>1.0-SNAPSHOT</version>
+  <version>1.1-SNAPSHOT</version>
   <name>example-openid-connect-overlay</name>
 
   <modules>
@@ -20,7 +23,7 @@
   <dependencies>
     <dependency>
       <groupId>org.mitre</groupId>
-      <artifactId>openid-connect-server</artifactId>
+      <artifactId>openid-connect-server-webapp</artifactId>
       <type>war</type>
       <version>${mitreid-version}</version>
     </dependency>
@@ -35,10 +38,10 @@
 
   <properties>
     <java-version>1.6</java-version>
-    <org.springframework-version>3.1.1.RELEASE</org.springframework-version>
+    <org.springframework-version>3.2.3.RELEASE</org.springframework-version>
     <org.slf4j-version>1.5.10</org.slf4j-version>
     <spring.security.version>3.1.0.RELEASE</spring.security.version>
-    <mitreid-version>1.0.2</mitreid-version>
+    <mitreid-version>1.1.3</mitreid-version>
   </properties>
 
   <build>
@@ -62,7 +65,7 @@
   <parent>
     <artifactId>example-openid-connect-overlay</artifactId>
     <groupId>org.example</groupId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.1-SNAPSHOT</version>
     <relativePath>..</relativePath>
   </parent>
   <artifactId>my-openid-connect</artifactId>
@@ -85,7 +88,7 @@
           <overlays>
             <overlay>
               <groupId>org.mitre</groupId>
-              <artifactId>openid-connect-server</artifactId>
+              <artifactId>openid-connect-server-webapp</artifactId>
             </overlay>
           </overlays>
         </configuration>
@@ -95,7 +98,7 @@
    <dependencies>
       <dependency>
         <groupId>org.mitre</groupId>
-        <artifactId>openid-connect-server</artifactId>
+        <artifactId>openid-connect-server-webapp</artifactId>
         <type>war</type>
         <version>${mitreid-version}</version> 
       </dependency>
