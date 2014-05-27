@@ -1,18 +1,18 @@
 ## Development 
- * [Maven Artifacts](wiki/Maven-Dependency)
- * [Build Instructions](wiki/Build-instructions)
- * [Maven Overlay](wiki/Maven-Overlay-Project-How-To)
- * [Supported Features](wiki/Features)
- * [Architecture](wiki/Architecture)
+ * [Maven Artifacts](Maven-Dependency)
+ * [Build Instructions](Build-instructions)
+ * [Maven Overlay](Maven-Overlay-Project-How-To)
+ * [Supported Features](Features)
+ * [Architecture](Architecture)
 
 ## Clients
- * [Client Filter Configuration](wiki/Client-configuration)
- * [Token Introspecting Client Filter](wiki/Token-Introspecting-Client-Config)
+ * [Client Filter Configuration](Client-configuration)
+ * [Token Introspecting Client Filter](Token-Introspecting-Client-Config)
  
 ## Servers
- * [Server Configuration](wiki/Server-configuration)
- * [Server API](wiki/API)
- * [Key Generation](wiki/Key-generation)
+ * [Server Configuration](Server-configuration)
+ * [Server API](API)
+ * [Key Generation](Key-generation)
  
 ## Links
  * [GitHub Project](https://github.com/mitreid-connect)
