@@ -9,7 +9,9 @@ The MITREid Connect server can function as an OpenID Connect Identity Provider (
 
 ## user-context.xml
 
-If you override this file, be sure to include the `promptFilter` in your configured filters stack for handling `prompt=login`, `prompt=consent`, and `prompt=none` functions. Also make sure your primary authentication filter references `authenticationTimeStamper` as its `authenticationSuccessHandler`. An example of a custom configuration follows:
+If you override this file, be sure to include the `promptFilter` in your configured filters stack for handling `prompt=login`, `prompt=consent`, `prompt=none`, and `max_auth_age` functions. Ensure that the primary authentication filter references `authenticationTimeStamper` as its `authenticationSuccessHandler` in order for the server to keep track of the end user's authentication time. 
+
+An example of a custom configuration follows:
 
 ```xml
 

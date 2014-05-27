@@ -41,7 +41,7 @@ You can find an example of the results of this guide [here](https://github.com/m
     <org.springframework-version>3.2.3.RELEASE</org.springframework-version>
     <org.slf4j-version>1.5.10</org.slf4j-version>
     <spring.security.version>3.1.0.RELEASE</spring.security.version>
-    <mitreid-version>1.1.3</mitreid-version>
+    <mitreid-version>1.1.6</mitreid-version>
   </properties>
 
   <build>
