@@ -6,7 +6,8 @@ Below is a the dependency information for each of our artifacts, using the lates
 
 ## openid-connect-parent
 
-The parent Maven project, which depends on each of the following artifacts. Include this in your dependency set if you need classes from each of the other three artifacts.
+The parent Maven project, which depends on each of the following artifacts. Include this in your dependency set if you need to pull all of the submodules as well.
+
 ```xml
     <dependency>
         <groupId>org.mitre</groupId>
