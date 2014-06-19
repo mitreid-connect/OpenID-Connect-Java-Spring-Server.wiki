@@ -10,7 +10,6 @@
  * [Build Instructions](Build-instructions)
  * [Maven Overlay](Maven-Overlay-Project-How-To)
  * [Supported Features](Features)
- * [Architecture](Architecture)
 
 ## Clients
  * [Client Filter Configuration](Client-configuration)
