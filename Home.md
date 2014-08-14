@@ -11,7 +11,6 @@ The current legacy release is **1.0.16**. Development of this is currently track
  * [Build Instructions](wiki/Build-instructions), how to build this project using Maven
  * [Maven Overlay](wiki/Maven-Overlay-Project-How-To), the recommended way to build and deploy a custom server
  * [Supported Features](wiki/Features), a list of current and planned features implemented in MITREid Connect
- * [Architecture](wiki/Architecture), an overview of the server's architecture
 
 ## Clients
  * [Client Filter Configuration](wiki/Client-configuration), how to configure the MITREid Connect Client-side filter
