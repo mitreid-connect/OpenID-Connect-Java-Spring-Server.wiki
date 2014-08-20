@@ -43,7 +43,7 @@ This file defines the `ConfigurationPropertiesBean` that holds basic, static con
 
 ## Endpoints
 
-The OAuth2 and OpenID Connect endpoints are currently set to the following values:
+The OAuth2 and OpenID Connect endpoints are currently set to the following values, appended to the `issuer` URL:
 
 * Authorization endpoint: /authorize
 * Token endpoint: /token
