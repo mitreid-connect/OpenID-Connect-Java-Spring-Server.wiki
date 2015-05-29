@@ -2,9 +2,9 @@ MITREid Connect is a reference implementation of the OpenID Connect protocol ser
 
 The current **master** development branch is working towards the **1.2.0** release.
 
-The current stable release is **1.1.15**. Development of this is currently tracked on the **1.1.x** branch.
+The current stable release is **1.1.16**. Development of this is currently tracked on the **1.1.x** branch.
 
-The current legacy release is **1.0.21**. Development of this is currently tracked on the **1.0.x** branch and will be limited to major bugfixes and security updates. To upgrade from the legacy 1.0 series, see instructions at [Upgrading from 1.0 to 1.1](wiki/Upgrading-1.0-to-1.1).
+The current legacy release is **1.0.22**. Development of this is currently tracked on the **1.0.x** branch and will be limited to major bugfixes and security updates. To upgrade from the legacy 1.0 series, see instructions at [Upgrading from 1.0 to 1.1](wiki/Upgrading-1.0-to-1.1).
 
 # Project Information
 
