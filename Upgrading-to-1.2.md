@@ -1,4 +1,4 @@
-The **1.1** version of MITREid Connect contains several changes from the **1.0** version series that will require a manual upgrade process.
+The **1.2** version of MITREid Connect contains several changes from previous version series that will require a manual upgrade process.
 
 ## Spring Versions
 
