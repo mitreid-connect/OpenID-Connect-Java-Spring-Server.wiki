@@ -1,4 +1,4 @@
-This project is tested to build on Java 6 and Java 7. It uses Maven as its build system, and should run on Maven 3.0 and above. The project makes use of Maven submodules to organize components.
+This project is tested to build on Java 7. It uses Maven as its build system, and should run on Maven 3.0 and above. The project makes use of Maven submodules to organize components.
 
 # Git Checkout and Initialization
 
@@ -33,7 +33,7 @@ The build process produces a .jar file for `openid-connect-common`, `openid-conn
     openid-connect-server/target/openid-connect-server-{VERSION}.jar
     openid-connect-server-webapp/target/openid-connect-server-webapp.war
 
-Where `{VERSION}` is the current build version of the project such as `1.1.0-SNAPSHOT`.
+Where `{VERSION}` is the current build version of the project such as `1.2.0-SNAPSHOT`.
 
 ## Common Maven Options
 
