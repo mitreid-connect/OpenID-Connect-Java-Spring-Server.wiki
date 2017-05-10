@@ -19,3 +19,4 @@
  * [Server Configuration](Server-configuration)
  * [Server API](API)
  * [Key Generation](Key-generation)
+ * [Language Files](Language-files)
