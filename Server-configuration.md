@@ -55,4 +55,4 @@ The OAuth2 and OpenID Connect endpoints are currently set to the following value
 
 ## Language
 
-The server's display strings can be translated into other languages or customized for specific deployments as show in the (language files)[Language-files] documentation.
+The server's display strings can be translated into other languages or customized for specific deployments as show in the [language files](Language-files) documentation.
