@@ -13,10 +13,13 @@
 
 ## Clients
  * [Client Filter Configuration](Client-configuration)
- * [Token Introspecting Client Filter](Token-Introspecting-Client-Config)
+
+## Protected Resources
+ * [Token Introspecting Filter](Token-Introspecting-Client-Config)
  
 ## Servers
  * [Server Configuration](Server-configuration)
  * [Server API](API)
  * [Key Generation](Key-generation)
  * [Language Files](Language-files)
+ * [Clustering](Clustering)
