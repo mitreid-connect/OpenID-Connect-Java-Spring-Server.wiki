@@ -233,7 +233,7 @@ Create a new client on the system. Request body is an `application/json` object 
         "reuseRefreshToken": true,
         "dynamicallyRegistered": false,
         "allowIntrospection": false,
-        "idTokenValiditySeconds": 600,
+        "idTokenValiditySeconds": 600
 }
 ```
 
