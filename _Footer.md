@@ -1,1 +1,1 @@
-Copyright &copy;2017 [MIT Internet Trust Consortium](http://www.trust.mit.edu/). Software is available under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license. Documentation available under the [Creative Commons 3.0 By-NC](http://creativecommons.org/licenses/by-nc/3.0/) license.
+Software is available under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) license. Documentation available under the [Creative Commons 3.0 By-NC](http://creativecommons.org/licenses/by-nc/3.0/) license.
